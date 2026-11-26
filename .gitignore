@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+*.tmp.xlsx
+
+# Secretos: nunca subir
+config.env
+*.env
+!config.ejemplo.env
+
+# Datos de ventas (contienen datos personales de clientes)
+datos/**
+!datos/**/
+!datos/**/.gitkeep
+
+# Captura con datos de la conexión de producción
+docs/img/conexion_tlq_web_produccion.png
